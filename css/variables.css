@@ -1,0 +1,24 @@
+@font-face { font-family: Almendra; font-weight: 700; font-display: swap; src: url(../assets/fonts/Almendra-Bold.woff2) format("woff2"); }
+@font-face { font-family: Almendra; font-weight: 400; font-display: swap; src: url(../assets/fonts/Almendra-Regular.woff2) format("woff2"); }
+@font-face { font-family: "Alegreya Sans"; font-weight: 400; font-display: swap; src: url(../assets/fonts/AlegreyaSans-Regular.woff2) format("woff2"); }
+@font-face { font-family: "Alegreya Sans"; font-weight: 500; font-display: swap; src: url(../assets/fonts/AlegreyaSans-Medium.woff2) format("woff2"); }
+@font-face { font-family: "La Belle Aurore"; font-display: swap; src: url(../assets/fonts/LaBelleAurore.woff2) format("woff2"); }
+
+:root {
+  --forest-950: #0D1F17;
+  --night-near: #143036;
+  --snow: #F6FAF9;
+  --amber-200: #FFDDA3;
+  --amber-400: #F4AE4E;
+  --champ-300: #E6CF9F;
+  --cream: #FBF3E3;
+  --ink: #33251A;
+
+  --display: Almendra, Georgia, serif;
+  --body: "Alegreya Sans", "Segoe UI", sans-serif;
+  --hand: "La Belle Aurore", cursive;
+
+  /* One world unit. The world is 1000 units tall and fills the screen from the bottom up. */
+  --u: max(.1vh, .0527vw);
+}
+@supports (height: 1dvh) { :root { --u: max(.1dvh, .0527vw); } }

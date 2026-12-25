@@ -1,0 +1,7 @@
+/* A phone held sideways: little height, so the words move up and shrink. */
+@media (max-height: 520px) {
+  .say { top: 5vh; width: min(70vw, 34rem); }
+  .say h1 { font-size: 2.1rem; }
+  .say p { margin-top: .2rem; font-size: 1.1rem; }
+  .button { margin-top: .5rem; font-size: 1.1rem; }
+}

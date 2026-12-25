@@ -1,0 +1,31 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+
+html, body { height: 100%; overflow: hidden; overscroll-behavior: none; background: var(--night-near); }
+body { color: var(--snow); font: 400 1.25rem/1.4 var(--body); -webkit-text-size-adjust: 100%; }
+
+#stage, .scene, #snow { position: fixed; inset: 0; }
+.scene { overflow: hidden; }
+#snow { width: 100%; height: 100%; pointer-events: none; }
+
+/* The world. Pictures are placed in units; --x, --y, --w and --h come from the artwork file. */
+.world { position: absolute; left: 50%; bottom: 0; width: 0; height: calc(1000 * var(--u)); }
+.plane { position: absolute; left: 0; top: calc(560 * var(--u)); width: 0; height: 0; }
+.plane-body { position: absolute; }
+/* Looking around moves the planes (js/stage.js) and this layer of buttons together. */
+.touch { translate: calc(var(--pan, 0) * var(--u) * -1) 0; }
+.actor { position: absolute; left: calc(var(--x) * var(--u)); top: calc(var(--y) * var(--u)); }
+.world .actor img, .world .actor svg { position: absolute; left: calc(var(--x) * var(--u) * var(--k)); top: calc(var(--y) * var(--u) * var(--k)); width: calc(var(--w) * var(--u) * var(--k)); height: calc(var(--h) * var(--u) * var(--k)); }
+.world img, .world .light, .pane, .bulb, .hotspot {
+  position: absolute;
+  left: calc(var(--x) * var(--u)); top: calc(var(--y) * var(--u));
+  width: calc(var(--w) * var(--u)); height: calc(var(--h) * var(--u));
+}
+.world img { max-width: none; user-select: none; pointer-events: none; }
+.light {
+  border-radius: 50%; pointer-events: none;
+  background: radial-gradient(closest-side, rgb(255 233 191 / .95), rgb(251 217 160 / .55) 18%, rgb(240 168 72 / .18) 50%, rgb(240 168 72 / 0));
+}
+.pane { border-radius: 12%; background: linear-gradient(#4A5A44, #4A5A44) 50% 50% / 11% 100% no-repeat, linear-gradient(#4A5A44, #4A5A44) 50% 50% / 100% 8% no-repeat, #FFDDA3; }
+.bulb { border-radius: 50%; background: #FFF0CC; box-shadow: 0 0 calc(7 * var(--u)) calc(3 * var(--u)) rgb(255 200 110 / .75); }
+.veil { position: absolute; inset: 0; background: #081C22; pointer-events: none; }

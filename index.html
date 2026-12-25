@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" class="loading">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#143036">
+<title>Somewhere, Just for You</title>
+<link rel="icon" href="assets/images/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Almendra-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/AlegreyaSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="modulepreload" href="js/content.js">
+<link rel="modulepreload" href="js/content-tools.js">
+<link rel="modulepreload" href="js/scene-manager.js">
+<link rel="modulepreload" href="js/discovery-manager.js">
+<link rel="modulepreload" href="js/audio-manager.js">
+<link rel="modulepreload" href="js/animation-manager.js">
+<link rel="modulepreload" href="js/interaction-manager.js">
+<link rel="modulepreload" href="js/loader.js">
+<link rel="modulepreload" href="js/stage.js">
+<link rel="modulepreload" href="js/fx/particles.js">
+<link rel="modulepreload" href="js/ui/dialogue.js">
+<link rel="modulepreload" href="js/scene-kit.js">
+<link rel="modulepreload" href="js/ui/stars.js">
+<link rel="modulepreload" href="js/ui/companion.js">
+<link rel="modulepreload" href="assets/images/fox/art.js">
+<link rel="modulepreload" href="scenes/invitation.js">
+<link rel="modulepreload" href="assets/images/scene-1/art.js">
+<script src="vendor/gsap/gsap.min.js" defer></script>
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<main><div id="stage"></div></main>
+<div id="stars" hidden></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div id="loading" role="status"><svg viewBox="-20 -20 40 40" aria-hidden="true"><path d="M0-16 4.4-5.4 15.6-4.6 7 2.7 9.7 13.6 0 7.6-9.7 13.6-7 2.7-15.6-4.6-4.4-5.4Z"/></svg><p>Just a moment...</p></div>
+<div id="trouble" class="note" role="alert" hidden><p>Something got lost in the snow.</p><button type="button" class="button">Try again</button></div>
+<button type="button" id="sound" aria-label="Turn sound on" hidden><svg viewBox="0 0 48 52" aria-hidden="true"><path d="M24 0V9" stroke="#E5CFA0" stroke-width="1.5"/><path d="M8 8H40L43 14 41 47 24 50 6 47 5 14Z" fill="#E5CFA0"/><circle cx="24" cy="13" r="2.4" fill="#17353A"/><path d="M14 26h5l7-6v20l-7-6h-5Z" fill="#1B3A2C"/><path class="off" d="M31 26l6 8M37 26l-6 8" stroke="#1B3A2C" stroke-width="2.4" stroke-linecap="round"/><path class="on" d="M30 25q4 5 0 10M34 22q7 8 0 16" fill="none" stroke="#1B3A2C" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+<noscript><p class="note">This little world needs JavaScript to open.</p></noscript>
+</body>
+</html>
